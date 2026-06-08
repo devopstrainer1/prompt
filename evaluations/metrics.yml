@@ -1,0 +1,6 @@
+accuracy: true
+factuality: true
+hallucination_rate: true
+latency: true
+token_cost: true
+usefulness: true

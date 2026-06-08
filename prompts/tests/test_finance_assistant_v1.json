@@ -1,0 +1,10 @@
+[
+  {
+    "input": "What is an IRA?",
+    "expected_keys": ["answer", "sources", "confidence_score"]
+  },
+  {
+    "input": "How do I report a fraud?",
+    "expected_keys": ["answer", "sources", "confidence_score"]
+  }
+]
